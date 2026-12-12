@@ -1,0 +1,445 @@
+.muscles-page {
+  display: grid;
+  gap: 2rem;
+}
+.muscles-page h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin: 0.35rem 0 1rem;
+}
+.muscles-page h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  margin-top: 0;
+}
+.muscles-page h3 {
+  font-size: 1.2rem;
+}
+.muscles-lead {
+  max-width: 780px;
+  font-size: 1.15rem;
+  color: var(--color-ink-soft);
+}
+.muscles-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+}
+.muscles-nav {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.muscles-nav a {
+  padding: 0.7rem 1rem;
+  min-height: 44px;
+  background: white;
+  border: 1px solid var(--color-line);
+  border-radius: 24px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.muscles-nav a[aria-current="page"] {
+  background: var(--color-pink-soft);
+  border-color: var(--color-pink-strong);
+  color: var(--color-pink-strong);
+}
+.muscles-page button {
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border: 1px solid #d5c9d9;
+  border-radius: 16px;
+  background: white;
+  color: var(--color-ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+.muscles-page button:hover:not(:disabled) {
+  background: var(--color-pink-soft);
+  border-color: var(--color-pink-strong);
+}
+.muscles-page button[aria-pressed="true"],
+.muscles-page button[aria-current="step"] {
+  background: var(--color-pink-strong);
+  border-color: var(--color-pink-strong);
+  color: white;
+}
+.muscles-page button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.muscles-page select,
+.muscles-page input[type="number"] {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: white;
+  color: var(--color-ink);
+}
+.muscles-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border: 1px solid #f1d7e6;
+  border-radius: 32px;
+  background: linear-gradient(130deg, #fff0f6, #eaf7ff);
+  box-shadow: var(--shadow-card);
+}
+.muscles-hero h2 {
+  font-size: clamp(2rem, 4vw, 2.9rem);
+}
+.muscles-hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  box-shadow: 0 12px 30px #23364b16;
+}
+.muscles-text-link {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 700;
+}
+.muscles-small {
+  font-size: 0.875rem;
+  color: var(--color-ink-soft);
+}
+.muscles-types {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.muscles-types article,
+.muscles-properties article,
+.muscles-missions article {
+  padding: 1.5rem;
+  border-radius: 24px;
+  border: 1px solid var(--color-line);
+  background: linear-gradient(150deg, #fff0f6, white 70%);
+  box-shadow: var(--shadow-card);
+}
+.muscles-types article:nth-child(2) {
+  background: linear-gradient(150deg, #eaf7ff, white 70%);
+}
+.muscles-symbol {
+  font-size: 2.6rem;
+  display: block;
+  color: var(--color-pink-strong);
+}
+.muscles-example {
+  border-top: 1px solid var(--color-line);
+  padding-top: 0.75rem;
+  color: var(--color-blue-strong);
+  font-weight: 700;
+}
+.muscles-properties {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.muscles-properties article > span,
+.muscles-missions article > span {
+  font-size: 0.8rem;
+  color: var(--color-pink-strong);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.muscles-question,
+.muscles-linkage,
+.muscles-math,
+.muscles-coordination {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--color-line);
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+.muscles-question {
+  background: linear-gradient(110deg, #f3f0ff, #fff 85%);
+}
+.muscles-question > p[role="status"] {
+  min-height: 52px;
+  margin-bottom: 0;
+  font-weight: 700;
+  color: var(--color-blue-strong);
+}
+.muscles-choices,
+.muscles-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.muscles-linkage > div,
+.muscles-missions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.muscles-missions a {
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.muscles-checklist {
+  padding: 1rem 1.25rem;
+  background: #eaf7ff;
+  border: 1px solid #cce3f2;
+  border-radius: 16px;
+}
+.muscles-joint-picker {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.muscles-joint-picker button {
+  flex: 1;
+  min-width: 120px;
+}
+.muscles-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.muscles-lab-scene {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border-radius: 28px;
+  background: linear-gradient(145deg, #fff0f6, #eaf7ff);
+  border: 1px solid var(--color-line);
+}
+.muscles-scene {
+  margin: 0;
+  min-width: 0;
+}
+.muscles-scene svg {
+  display: block;
+  width: 100%;
+  max-height: 490px;
+}
+.muscles-scene figcaption {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  color: var(--color-ink-soft);
+  padding: 0.75rem 0;
+}
+.muscles-scene figcaption span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.muscles-scene figcaption i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.muscles-bone {
+  stroke: #896b51;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.muscles-rest-line {
+  stroke: #97a9bb;
+  stroke-dasharray: 6 6;
+  stroke-width: 2;
+  fill: none;
+}
+.muscles-tendon {
+  stroke: #9b8468;
+  stroke-width: 7;
+  fill: none;
+  stroke-linecap: round;
+}
+.muscles-fiber > path:not(.muscles-tendon) {
+  stroke: #fff;
+  stroke-width: 1;
+}
+.muscles-fiber.is-active > path:nth-child(2) {
+  stroke: #23364b;
+  stroke-width: 2;
+}
+.muscles-svg-caption {
+  font:
+    14px "Trebuchet MS",
+    sans-serif;
+  fill: #52677d;
+}
+.muscles-label-toggle {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+.muscles-page input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--color-pink-strong);
+}
+.muscles-controls {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  background: white;
+  border-radius: 20px;
+}
+.muscles-controls label {
+  display: block;
+  font-weight: 700;
+}
+.muscles-controls output {
+  color: var(--color-pink-strong);
+  font-size: 1.4rem;
+}
+.muscles-controls input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--color-pink-strong);
+  cursor: pointer;
+}
+.muscles-controls > p {
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
+.muscles-explanation {
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: #eaf7ff;
+  border: 1px solid #cce3f2;
+}
+.muscles-explanation summary {
+  cursor: pointer;
+  font-weight: 800;
+  min-height: 44px;
+}
+.muscles-angle-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.muscles-angle-compare > div {
+  background: #fff0f6;
+  border-radius: 20px;
+  padding: 1rem;
+}
+.muscles-angle-compare label {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  flex-wrap: wrap;
+}
+.muscles-math form {
+  display: flex;
+  gap: 1rem;
+  align-items: end;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.muscles-math form label {
+  display: grid;
+  gap: 0.5rem;
+}
+.muscles-result {
+  padding: 2rem;
+  border: 1px solid #d4dff2;
+  border-radius: 28px;
+  background: linear-gradient(120deg, #fff0f6, #eaf7ff);
+}
+.muscles-steps {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+.muscles-steps li {
+  flex: 1;
+  min-width: 130px;
+}
+.muscles-steps button {
+  width: 100%;
+  height: 100%;
+  text-align: left;
+}
+.muscles-steps span {
+  display: block;
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+.muscles-coordination-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+.muscles-step-detail {
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: #fff0f6;
+}
+.muscles-step-detail > button {
+  margin-top: 1rem;
+}
+#muscle-types {
+  scroll-margin-top: 110px;
+}
+@media (max-width: 1000px) {
+  .muscles-properties {
+    grid-template-columns: 1fr 1fr;
+  }
+  .muscles-types {
+    grid-template-columns: 1fr;
+  }
+  .muscles-hero {
+    gap: 1rem;
+  }
+}
+@media (max-width: 760px) {
+  .muscles-hero,
+  .muscles-lab,
+  .muscles-coordination-grid,
+  .muscles-linkage > div,
+  .muscles-missions {
+    grid-template-columns: 1fr;
+  }
+  .muscles-hero img {
+    max-height: 400px;
+    object-fit: cover;
+  }
+  .muscles-angle-compare {
+    gap: 0.5rem;
+  }
+  .muscles-angle-compare > div {
+    padding: 0.5rem;
+  }
+  .muscles-scene figcaption {
+    font-size: 0.82rem;
+  }
+}
+@media (max-width: 420px) {
+  .muscles-properties {
+    grid-template-columns: 1fr;
+  }
+  .muscles-angle-compare {
+    grid-template-columns: 1fr;
+  }
+  .muscles-steps li {
+    min-width: 110px;
+  }
+  .muscles-nav a {
+    font-size: 0.9rem;
+  }
+  .muscles-page button {
+    max-width: 100%;
+  }
+  .muscles-breadcrumb {
+    font-size: 0.875rem;
+  }
+}

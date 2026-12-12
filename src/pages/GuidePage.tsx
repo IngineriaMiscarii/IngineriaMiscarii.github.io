@@ -1,3 +1,54 @@
 export function GuidePage() {
-  return <section><p className="eyebrow">Mini-ghid</p><h1>Cum folosești BIO-MOTION</h1><p>Alege un modul, citește instrucțiunea, încearcă activitatea și verifică explicația. Poți reveni oricând.</p><h2>Detectivul scheletului</h2><p>În puzzle și în jocul de etichete, selectează o piesă și apoi apasă reperul numerotat. Pe calculator poți și trage piesa. Pe telefon, folosește două atingeri; poți derula între piesă și reper fără să ții degetul apăsat.</p><p>Cu tastatura, folosește Tab pentru navigare și Enter sau Space pentru alegere. Escape anulează selecția. Ai trei vieți pe rundă. Poți alege exersarea fără limită înainte de prima încercare. Indiciul te ajută să înțelegi poziția osului.</p><p>Reînceperea golește doar runda curentă. Activitățile deja completate rămân salvate pe dispozitiv, dacă browserul permite. Dacă salvarea este blocată, rezultatele se păstrează în sesiunea deschisă.</p><p>În atlas, apasă numerele de pe os sau denumirile alăturate, apoi asociază structurile cu rolurile lor.</p></section>;
+  return (
+    <section>
+      <p className="eyebrow">Mini-ghid</p>
+      <h1>Cum folosești BIO-MOTION</h1>
+      <p>
+        Alege un modul, citește instrucțiunea, încearcă activitatea și verifică
+        explicația. Poți reveni oricând.
+      </p>
+      <h2>Detectivul scheletului</h2>
+      <p>
+        În puzzle și în jocul de etichete, selectează o piesă și apoi apasă
+        reperul numerotat. Pe calculator poți și trage piesa. Pe telefon,
+        folosește două atingeri; poți derula între piesă și reper fără să ții
+        degetul apăsat.
+      </p>
+      <p>
+        Cu tastatura, folosește Tab pentru navigare și Enter sau Space pentru
+        alegere. Escape anulează selecția. Ai trei vieți pe rundă. Poți alege
+        exersarea fără limită înainte de prima încercare. Indiciul te ajută să
+        înțelegi poziția osului.
+      </p>
+      <p>
+        Reînceperea golește doar runda curentă. Activitățile deja completate
+        rămân salvate pe dispozitiv, dacă browserul permite. Dacă salvarea este
+        blocată, rezultatele se păstrează în sesiunea deschisă.
+      </p>
+      <p>
+        În atlas, apasă numerele de pe os sau denumirile alăturate, apoi
+        asociază structurile cu rolurile lor.
+      </p>
+      <h2>Motorul corpului</h2>
+      <p>
+        Pe pagina Mușchi, descoperă cele trei tipuri de țesut muscular și cele
+        patru proprietăți, apoi răspunde la mini-misiuni. În laborator, alege pe
+        rând cotul, genunchiul, glezna și umărul. Pentru fiecare, răspunde
+        corect la predicție și apasă ambele butoane de mișcare.
+      </p>
+      <p>
+        Glisorul explorează poziții; butoanele aleg acțiunea musculară
+        ilustrată. „Redă lent” animă acțiunea selectată, „Pauză” o oprește, iar
+        „Reset” reia explorarea articulației curente. Cu tastatura, folosește
+        săgețile pe glisor și Enter pe butoane. Preferința de mișcare redusă
+        dezactivează redarea automată; toate pozițiile rămân accesibile.
+      </p>
+      <p>
+        Compară unghiurile 0°, 45° și 90° și calculează variația. În coordonare,
+        explorează toți cei cinci pași și răspunde la întrebare. Cele opt
+        obiective apar în progresul paginii Mușchi. Reîncercarea păstrează
+        realizările anterioare.
+      </p>
+    </section>
+  );
 }

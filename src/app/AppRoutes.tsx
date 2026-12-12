@@ -10,6 +10,9 @@ import { BonesPage } from "../features/bones/BonesPage";
 import { SkeletonGame } from "../features/bones/SkeletonGame";
 import { LabelGame } from "../features/bones/LabelGame";
 import { BoneStructurePage } from "../features/bones/BoneStructurePage";
+import { MusclesPage } from "../features/muscles/MusclesPage";
+import { SimulatorPage } from "../features/muscles/SimulatorPage";
+import { CoordinationPage } from "../features/muscles/CoordinationPage";
 
 export function AppRoutes() {
   return (
@@ -23,10 +26,9 @@ export function AppRoutes() {
         <Route path="oase/schelet" element={<SkeletonGame />} />
         <Route path="oase/etichete" element={<LabelGame />} />
         <Route path="oase/structura" element={<BoneStructurePage />} />
-        <Route
-          path="muschi/*"
-          element={<PlaceholderPage moduleName="Mușchi" />}
-        />
+        <Route path="muschi" element={<MusclesPage />} />
+        <Route path="muschi/simulator" element={<SimulatorPage />} />
+        <Route path="muschi/coordonare" element={<CoordinationPage />} />
         <Route
           path="igiena/*"
           element={<PlaceholderPage moduleName="Igienă" />}
