@@ -23,6 +23,12 @@ npm run dev
 
 Comenzi disponibile: `npm run lint`, `npm test`, `npm run build`, `npm run preview` și `npm run test:e2e`. Modulele și activitățile sunt încă în lucru; paginile curente sunt un shell de pornire.
 
+## Publicare pe GitHub Pages
+
+La fiecare push pe `main`, workflow-ul `.github/workflows/pages.yml` construiește aplicația Vite și publică folderul `dist/`. Pentru acest repository de tip `IngineriaMiscarii.github.io`, adresa publică este `https://ingineriamiscarii.github.io/`.
+
+În **Settings → Pages → Build and deployment**, sursa trebuie să fie **GitHub Actions**. Publicarea directă din `main / (root)` servește fișierele TypeScript sursă și lasă pagina goală. După schimbarea sursei, rulați workflow-ul „Deploy GitHub Pages” sau faceți un nou push pe `main` și verificați adresa publică.
+
 ## Principii
 
 - Fără cont, backend, profiluri medicale, telemetrie sau clasamente.
