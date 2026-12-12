@@ -1,15 +1,56 @@
 :root {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  color: #172d40;
-  background: #f5f8fc;
+  color-scheme: light;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  color: #23364b;
+  background: #f7fbff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --color-ink: #172d40;
-  --color-paper: #f5f8fc;
-  --color-bones: #345d85;
-  --color-muscles: #b43e4d;
-  --color-hygiene: #087d72;
-  --color-adaptations: #3c7047;
-  --radius-card: 1.25rem;
+
+  /* Brand and semantic colors */
+  --color-ink: #23364b;
+  --color-ink-soft: #52677d;
+  --color-paper: #f7fbff;
+  --color-surface: #ffffff;
+  --color-line: #dce8f3;
+  --color-pink: #f28ab5;
+  --color-pink-strong: #b12f68;
+  --color-pink-soft: #fff0f6;
+  --color-blue: #91cef3;
+  --color-blue-strong: #20658e;
+  --color-blue-soft: #eaf7ff;
+  --color-lilac: #a695e8;
+  --color-lilac-soft: #f3f0ff;
+  --color-mint: #83cdbb;
+  --color-mint-soft: #eaf8f4;
+  --color-success: #20785d;
+  --color-success-soft: #e9f8f0;
+  --color-error: #b93855;
+  --color-error-soft: #fff0f2;
+  --color-focus: #6946c6;
+
+  /* Module accents */
+  --color-bones: #20658e;
+  --color-muscles: #b12f68;
+  --color-hygiene: #287568;
+  --color-adaptations: #586a36;
+
+  /* Type scale */
+  --font-body: "Trebuchet MS", system-ui, sans-serif;
+  --font-display: "Trebuchet MS", system-ui, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+
+  /* Shape, shadow, and spacing */
+  --radius-sm: 0.75rem;
+  --radius-md: 1.125rem;
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 12px 30px rgb(52 92 126 / 9%);
+  --shadow-card-hover: 0 18px 38px rgb(52 92 126 / 15%);
+  --shadow-button: 0 6px 14px rgb(200 62 120 / 22%);
   --space-unit: 0.5rem;
+  --content-width: 1160px;
 }

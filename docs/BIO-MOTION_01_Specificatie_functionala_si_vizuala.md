@@ -100,21 +100,21 @@ Ordine sugerată, fără blocarea accesului: P1 → P2 → P3 → P4. Fiecare pr
 
 ### 2.3. Sistem vizual
 
-Stil propus: ilustrație 2D vectorială originală, simplificată dar corectă anatomic, aspect de laborator și atlas modern; text în limba română cu diacritice. Fundal deschis, carduri cu margini rotunjite, ierarhie tipografică, pictograme explicite. Nu reproduceți o interfață proprietară.
+Stil propus: ilustrație 2D vectorială originală, simplificată dar corectă anatomic, cu aspect de laborator modern și energie jucăușă potrivită pentru 12–14 ani. Identitatea vizuală folosește roz pudrat și baby blue, fundaluri luminoase, forme rotunjite și accente suficient de închise pentru lizibilitate. Textul este în limba română cu diacritice. Nu reproduceți o interfață proprietară.
 
 | Element | Paletă propusă | Motivație |
 |---|---|---|
-| Fundal general | #F5F8FC | claritate |
-| Text principal | #172D40 | contrast |
-| P1 Oase | #345D85, ivory #F4E6CA | atlas |
-| P2 Mușchi | #B43E4D, #406E9C | antagoniști |
-| P3 Igienă | #087D72, #E5F6F1 | prevenție |
-| P4 Terestru | #3C7047 | vegetație |
-| P4 Acvatic | #126897 | apă |
-| P4 Aerian | #5378B2 | cer |
-| Corect / incorect | verde / roșu plus icon și text | culoarea singură nu transmite verdictul |
+| Fundal general | #F7FBFF | alb rece, luminos |
+| Text principal | #23364B | contrast și lizibilitate |
+| Roz de identitate | #F28AB5; accent text #B12F68; tintă #FFF0F6 | energie, invitație la explorare |
+| Baby blue | #91CEF3; accent text #20658E; tintă #EAF7FF | calm și legătura cu știința |
+| P1 Oase | #20658E, baby blue | atlas și structură |
+| P2 Mușchi | #B12F68, roz pudrat | energie și mișcare |
+| P3 Igienă | #287568, mentă pală #EAF8F4 | grijă și prevenție |
+| P4 Adaptări | #586A36, verde pal #F2F6E9 | natură |
+| Corect / incorect | #20785D / #B93855, mereu cu icon și text | culoarea singură nu transmite verdictul |
 
-Tipografie: font de sistem, alternativ un font cu licență liberă și suport românesc; titluri 26–40 px, corp 16–18 px, etichete 14–16 px. Spațiere în multipli de 4–8 px; ținte tactile recomandate de cel puțin 44 px. Suport mobil 360 px, tabletă și desktop. Nicio animație cu flash, nicio derulare forțată, setare de mișcare redusă și buton „Sari peste introducere”. Fără sunete obligatorii.
+Tipografie: stack local `"Trebuchet MS", system-ui, sans-serif`, fără font încărcat automat de la o terță parte; titluri 26–40 px pe pagini și hero fluid până la circa 74 px, corp 16–18 px, etichete minimum 13 px. Spațiere în multipli de 4–8 px; raze de 12–24 px; ținte tactile de minimum 44 px. Suport de la 320 px, țintă de conținut mobil 360 px, tabletă și desktop. Nicio animație cu flash, nicio derulare forțată, setare `prefers-reduced-motion` și buton „Sari peste introducere”. Fără sunete obligatorii. Specificația completă: `docs/sistem-vizual-si-stiluri.md`.
 
 ## 3. P1 — Oase: Detectivul scheletului
 

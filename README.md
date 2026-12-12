@@ -6,6 +6,7 @@ Site educațional în limba română pentru unitatea „Locomoția” (clasa a V
 
 - [Specificație funcțională, pedagogică și vizuală](docs/BIO-MOTION_01_Specificatie_functionala_si_vizuala.md)
 - [Arhitectură tehnică și ierarhia fișierelor](docs/BIO-MOTION_02_Arhitectura_tehnica_si_ierarhia_fisierelor.md)
+- [Sistem vizual și specificații CSS](docs/sistem-vizual-si-stiluri.md)
 - [Mini-ghid pentru elev](docs/mini-ghid-elev.md)
 - [Surse și licențe](docs/surse-si-licente.md)
 - [Jurnal Connect–Reflect–Affect](docs/jurnal-connect-reflect-affect.md)
