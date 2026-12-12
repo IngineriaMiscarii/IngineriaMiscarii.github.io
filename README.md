@@ -29,6 +29,10 @@ La fiecare push pe `main`, workflow-ul `.github/workflows/pages.yml` construieș
 
 În **Settings → Pages → Build and deployment**, sursa trebuie să fie **GitHub Actions**. Publicarea directă din `main / (root)` servește fișierele TypeScript sursă și lasă pagina goală. După schimbarea sursei, rulați workflow-ul „Deploy GitHub Pages” sau faceți un nou push pe `main` și verificați adresa publică.
 
+Workflow-ul are două joburi: `build` generează și încarcă artefactul `github-pages`, iar `deploy` pornește după reușita build-ului. Înainte de publicare, verifică prin API că artefactul cu ID-ul returnat de upload este disponibil și neexpirat; dacă lista este încă goală, reîncearcă timp de cel mult aproximativ un minut. Artefactul este păstrat șapte zile. Acțiunile folosesc versiuni cu runtime Node.js 24; `node-version: 22` rămâne versiunea folosită pentru construirea aplicației.
+
+Dacă apare „No artifacts named github-pages”, verificați pasul de upload și lista **Artifacts** a aceleiași rulări. În rularea din 12.12.2026, upload-ul reușise, dar deploy-ul pornit imediat după el a primit o listă goală; artefactul a fost ulterior vizibil prin API. Verificarea cu reîncercări tratează această întârziere de disponibilitate. Dacă artefactul a expirat, folosiți **Re-run all jobs** pentru a-l reconstrui. Modificările workflow-ului intră în vigoare printr-o rulare nouă după commit și push; reluarea unei rulări vechi folosește configurația ei inițială.
+
 ## Principii
 
 - Fără cont, backend, profiluri medicale, telemetrie sau clasamente.
