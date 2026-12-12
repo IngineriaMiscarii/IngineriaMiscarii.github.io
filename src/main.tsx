@@ -5,6 +5,7 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/layout.css';
 import './styles/home.css';
+import './features/bones/bones.css';
 import './styles/motion.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
