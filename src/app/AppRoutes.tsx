@@ -13,6 +13,11 @@ import { BoneStructurePage } from "../features/bones/BoneStructurePage";
 import { MusclesPage } from "../features/muscles/MusclesPage";
 import { SimulatorPage } from "../features/muscles/SimulatorPage";
 import { CoordinationPage } from "../features/muscles/CoordinationPage";
+import { HygienePage } from "../features/hygiene/HygienePage";
+import { BackpackPage } from "../features/hygiene/BackpackPage";
+import { SpinePage } from "../features/hygiene/SpinePage";
+import { TraumaPage } from "../features/hygiene/TraumaPage";
+import { FirstAidPage } from "../features/hygiene/FirstAidPage";
 
 export function AppRoutes() {
   return (
@@ -29,10 +34,11 @@ export function AppRoutes() {
         <Route path="muschi" element={<MusclesPage />} />
         <Route path="muschi/simulator" element={<SimulatorPage />} />
         <Route path="muschi/coordonare" element={<CoordinationPage />} />
-        <Route
-          path="igiena/*"
-          element={<PlaceholderPage moduleName="Igienă" />}
-        />
+        <Route path="igiena" element={<HygienePage />} />
+        <Route path="igiena/rucsac" element={<BackpackPage />} />
+        <Route path="igiena/coloana" element={<SpinePage />} />
+        <Route path="igiena/traumatisme" element={<TraumaPage />} />
+        <Route path="igiena/trusa" element={<FirstAidPage />} />
         <Route
           path="adaptari/*"
           element={<PlaceholderPage moduleName="Adaptări" />}

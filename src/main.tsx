@@ -7,6 +7,7 @@ import './styles/layout.css';
 import './styles/home.css';
 import './features/bones/bones.css';
 import './features/muscles/muscles.css';
+import './features/hygiene/hygiene.css';
 import './styles/motion.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(

@@ -49,6 +49,36 @@ export function GuidePage() {
         obiective apar în progresul paginii Mușchi. Reîncercarea păstrează
         realizările anterioare.
       </p>
+      <h2>Protejează-ți mișcarea</h2>
+      <p>
+        În simulatorul Rucsac, apasă destinațiile de pe personaj sau opțiunile
+        alăturate. Cu mouse-ul poți trage rucsacul. Explorează toate cele patru
+        configurații și răspunde la întrebare. „Reîncepe explorarea” revine la
+        poziția neutră.
+      </p>
+      <p>
+        În Coloana, asociază patru modele cu descrierile lor, rezolvă cele patru
+        situații și întrebarea despre specialist. Modelele nu permit un
+        diagnostic al tău sau al colegilor.
+      </p>
+      <p>
+        În Traumatisme, fiecare caz oferă diagnosticul fictiv sau suspiciunea.
+        Răspunde despre noțiune și conduită. „Caz nou” parcurge trei cazuri
+        amestecate fără repetare în set. Linkul către trusă păstrează cazul
+        ales.
+      </p>
+      <p>
+        În Trusa, bifează mai întâi cele patru acțiuni de protecție, apoi
+        selectează obiectele și apasă „Verifică alegerile”. Nu trebuie ales un
+        număr fix de obiecte. Obiectele condiționate de un adult instruit sunt
+        opționale. Nu executa manevre pe un coleg. Telefonul este virtual și nu
+        inițiază apeluri.
+      </p>
+      <p>
+        Activitățile se pot folosi prin tastatură (Tab, Enter/Space, săgeți
+        pentru liste). Progresul pentru cele patru misiuni este local;
+        reîncercările păstrează realizările anterioare.
+      </p>
     </section>
   );
 }

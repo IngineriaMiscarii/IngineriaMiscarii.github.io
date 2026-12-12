@@ -29,3 +29,20 @@ Revizuirea pedagogică de către profesor nu este consemnată ca efectuată. Sce
 | `muscles-hero` | `src/assets/muscles/muscles-hero.png` | Generat pentru proiect cu instrumentul încorporat OpenAI imagegen, 12.12.2026. Folosit decorativ; promptul complet în `modul-muschi.md`. |
 
 Nu s-a efectuat o revizuire cu profesorul sau cu elevii. Nu au fost preluate imagini anatomice din sursele de mai sus.
+
+## Modulul Igienă — surse consultate la 12.12.2026
+
+| ID | Sursă | Folosită pentru |
+|---|---|---|
+| `hygiene-scoliosis` | [NHS — Scoliosis](https://www.nhs.uk/conditions/scoliosis/) | Cauze și distincția față de postura temporară. |
+| `hygiene-kyphosis` | [NHS — Kyphosis](https://www.nhs.uk/conditions/kyphosis/) | Forme posturale/structurale și evaluare individualizată. |
+| `hygiene-lordosis` | [MedlinePlus — Lordosis](https://www.medlineplus.gov/ency/article/003278.htm) | Curbura lombară și accentuarea sa. |
+| `hygiene-backpack` | [American Academy of Pediatrics — School Backpack Safety](https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Backpack-Safety.aspx) | Distribuția sarcinii, ambele bretele și disconfort. |
+| `hygiene-sprain` | [NHS — Sprains and strains](https://www.nhs.uk/conditions/sprains-and-strains/) | Rece învelit și evitarea căldurii/masajului în leziuni recente. |
+| `hygiene-dislocation` | [NHS — Dislocated shoulder](https://www.nhs.uk/conditions/dislocated-shoulder/) | Luxația și necesitatea tratamentului medical, fără repoziționare de către elev. Noțiunea este generalizată pedagogic la cazul de gleznă. |
+| `hygiene-fracture` | [British Red Cross — Broken bones](https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone) | Susținere fără manipulare și ajutor urgent în contextul descris. Numărul britanic nu este folosit în site. |
+| `hygiene-112` | [Comisia Europeană — 112](https://digital-strategy.ec.europa.eu/ro/policies/112) | Numărul de urgență aplicabil în România. Nu există link de apel real. |
+| `hygiene-svg` | `features/hygiene/PostureScene.tsx`, `SpineComparison.tsx`, `InjuryScene.tsx`, `AidIcon.tsx` | SVG originale ale proiectului, fără preluarea figurilor surselor. Modele simplificate. |
+| `hygiene-hero` | `src/assets/hygiene/hygiene-hero.png` | Generat pentru proiect cu instrumentul încorporat OpenAI imagegen. Utilizare decorativă; prompt complet în `modul-igiena.md`. |
+
+Textele sunt sintetizate pentru gimnaziu, fără copierea articolelor. Revizuirea clinică/pedagogică cu profesor sau specialist **nu a fost efectuată**; specificația cere această validare înainte de publicare. Implementarea locală și testele software nu reprezintă o validare clinică.
