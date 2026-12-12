@@ -1,0 +1,15 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #172d40;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --color-ink: #172d40;
+  --color-paper: #f5f8fc;
+  --color-bones: #345d85;
+  --color-muscles: #b43e4d;
+  --color-hygiene: #087d72;
+  --color-adaptations: #3c7047;
+  --radius-card: 1.25rem;
+  --space-unit: 0.5rem;
+}
