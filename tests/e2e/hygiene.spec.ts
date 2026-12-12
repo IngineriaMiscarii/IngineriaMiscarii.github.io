@@ -26,7 +26,7 @@ test("P3 complet: patru activități, trei cazuri și progres după refresh", as
   await expect(
     page.getByText("Ai explorat distribuția sarcinii!"),
   ).toBeVisible();
-  await page.getByRole("link", { name: "Coloana", exact: true }).click();
+  await page.getByRole("link", { name: "Coloana vertebrală", exact: true }).click();
   for (const [i, form] of spineForms.entries())
     await page
       .getByRole("combobox", {
@@ -75,7 +75,7 @@ test("P3 complet: patru activități, trei cazuri și progres după refresh", as
   await expect(
     page.getByText("Ai explorat cele trei noțiuni și conduita de protecție!"),
   ).toBeVisible();
-  await page.getByRole("link", { name: "Trusa", exact: true }).click();
+  await page.getByRole("link", { name: "Prim ajutor", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: "Trusa de prim ajutor", exact: true }),
   ).toBeVisible();
@@ -174,7 +174,7 @@ test("360px, mișcare redusă și progres în sesiune când storage este blocat"
   await expect(
     page.getByText("Ai explorat distribuția sarcinii!"),
   ).toBeVisible();
-  for (const name of ["Coloana", "Traumatisme", "Trusa", "Descoperă"]) {
+  for (const name of ["Coloana vertebrală", "Traumatisme", "Prim ajutor", "Descoperă"]) {
     await page.getByRole("link", { name, exact: true }).click();
     expect(
       await page.evaluate(

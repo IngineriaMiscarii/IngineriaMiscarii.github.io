@@ -25,10 +25,10 @@ export function HygieneLayout({
         <NavLink to="/igiena" end>
           Descoperă
         </NavLink>
-        <NavLink to="/igiena/rucsac">Rucsacul</NavLink>
-        <NavLink to="/igiena/coloana">Coloana</NavLink>
+        <NavLink to="/igiena/rucsac">Simulare rucsac</NavLink>
+        <NavLink to="/igiena/coloana">Coloana vertebrală</NavLink>
         <NavLink to="/igiena/traumatisme">Traumatisme</NavLink>
-        <NavLink to="/igiena/trusa">Trusa</NavLink>
+        <NavLink to="/igiena/trusa">Prim ajutor</NavLink>
       </nav>
       {children}
       <p className="hygiene-education">
