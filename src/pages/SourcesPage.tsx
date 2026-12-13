@@ -81,6 +81,9 @@ export function SourcesPage() {
         Acest site are scop educațional și nu oferă diagnostic sau tratament
         medical.
       </p>
+      <h2>Modulul Adaptări</h2>
+      <p>Fiecare fișă din atlas include sursa zoologică a exemplului și o explicație în limba română.
+        Desenele animalelor sunt ilustrații schematice originale. Peisajul de pe pagina de intrare a fost generat cu OpenAI imagegen.</p>
     </section>
   );
 }

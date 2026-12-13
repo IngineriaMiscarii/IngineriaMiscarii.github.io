@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AdaptationsLayout } from './AdaptationsLayout';
 import { EnvironmentSelector } from './EnvironmentSelector';
-import { EnvironmentScene } from './EnvironmentScene';
+import expedition from '../../assets/adaptations/expedition.webp';
 import { EnvironmentTransition } from './EnvironmentTransition';
 import { useAdaptationProgress } from './useAdaptationProgress';
 import type { EnvironmentId } from './environmentData';
@@ -12,7 +12,7 @@ export function AdaptationsPage() {
   const { completed, memoryOnly, reset } = useAdaptationProgress();
   return <AdaptationsLayout title="Mișcarea în natură" intro="30 de animale. Trei medii. O mulțime de moduri de a ajunge dintr-un loc în altul.">
     <section className="adaptations-expedition" aria-labelledby="expedition-title">
-      <div className={`adaptations-landscape ${destination ? `travel-${destination}` : ''}`}><EnvironmentScene/></div>
+      <div className={`adaptations-landscape ${destination ? `travel-${destination}` : ''}`}><img src={expedition} alt="O rândunică în zbor, un iepure în salt și o țestoasă marină înotând." width="1254" height="1254"/></div>
       <div className="adaptations-expedition-copy"><p className="eyebrow">Pașaport de explorator</p><h2 id="expedition-title">Unde mergem astăzi?</h2><p>Alege un mediu, observă animalele și descoperă legătura dintre formă și mișcare.</p><EnvironmentSelector onChoose={setDestination} busy={Boolean(destination)} completed={completed}/></div>
       {destination && <EnvironmentTransition environment={destination}/>}
     </section>

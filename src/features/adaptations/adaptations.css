@@ -1,0 +1,353 @@
+.adaptations-page {
+  display: grid;
+  gap: 1.75rem;
+  min-width: 0;
+  --leaf: #586a36;
+}
+.adaptations-page h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin: 0.35rem 0 0.65rem;
+}
+.adaptations-page h2 {
+  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  margin: 0.35em 0;
+}
+.adaptations-page h3 {
+  margin: 0.4em 0;
+}
+.adaptations-page p {
+  margin: 0.6em 0;
+}
+.adaptations-lead {
+  max-width: 76ch;
+  font-size: 1.15rem;
+}
+.adaptations-breadcrumb,
+.adaptations-nav,
+.adaptations-play-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+.adaptations-nav a,
+.adaptations-page button {
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: white;
+  color: var(--color-ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+.adaptations-nav a {
+  text-decoration: none;
+  border-radius: 40px;
+}
+.adaptations-nav a.active,
+.adaptations-page button:hover:enabled {
+  background: var(--color-pink-soft);
+  border-color: var(--color-pink-strong);
+}
+.adaptations-page button:disabled {
+  cursor: default;
+}
+.adaptations-expedition,
+.adaptations-environment-hero,
+.adaptations-detail,
+.adaptations-play,
+.adaptations-result,
+.adaptations-passport,
+.adaptations-game-invite,
+.adaptations-transfer {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background: white;
+  padding: clamp(1rem, 3vw, 2.25rem);
+}
+.adaptations-expedition,
+.adaptations-environment-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.25rem);
+  background: linear-gradient(
+    125deg,
+    var(--color-pink-soft),
+    white 50%,
+    var(--color-blue-soft)
+  );
+}
+.adaptations-landscape {
+  overflow: hidden;
+  border-radius: 20px;
+}
+.adaptations-landscape > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.travel-aerian img {
+  transform: scale(1.35) translateY(10%);
+}
+.travel-acvatic img {
+  transform: scale(1.35) translateY(-10%);
+}
+.travel-terestru img {
+  transform: scale(1.2);
+}
+.adaptations-scene {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/2;
+  border-radius: 20px;
+}
+.adaptations-scene > svg {
+  width: 100%;
+  height: 100%;
+}
+.adaptations-scene.aerian > svg {
+  transform: scale(2.4);
+  transform-origin: center top;
+}
+.adaptations-scene.terestru > svg {
+  transform: scale(2);
+  transform-origin: center 59%;
+}
+.adaptations-scene.acvatic > svg {
+  transform: scale(3.9);
+  transform-origin: center bottom;
+}
+.adaptations-scene-animal {
+  position: absolute;
+  width: 33%;
+}
+.adaptations-scene-animal.animal-0 {
+  left: 3%;
+  top: 21%;
+}
+.adaptations-scene-animal.animal-1 {
+  left: 32%;
+  top: 47%;
+}
+.adaptations-scene-animal.animal-2 {
+  right: 3%;
+  top: 8%;
+}
+.adaptations-scene-animal svg > ellipse {
+  opacity: 0.28;
+}
+.adaptations-transition {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: white;
+  box-shadow: var(--shadow-card);
+  border-radius: 16px;
+  padding: 0.65rem;
+}
+.adaptations-environment-buttons,
+.adaptations-options {
+  display: grid;
+  gap: 0.5rem;
+}
+.adaptations-page .adaptations-environment-choice {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+}
+.adaptations-environment-choice > span:last-child {
+  margin-left: auto;
+}
+.adaptations-environment-choice span span,
+.adaptations-environment-choice small {
+  display: block;
+}
+.adaptations-environment-choice strong {
+  font-size: 1.3rem;
+}
+.adaptations-environment-choice small,
+.adaptations-note {
+  color: var(--color-ink-soft);
+  font-size: 0.9rem;
+}
+.adaptations-direction {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  background: var(--color-blue-soft);
+}
+.terestru .adaptations-direction {
+  background: #f2f6e9;
+}
+.aerian .adaptations-direction {
+  background: var(--color-pink-soft);
+}
+.adaptations-passport,
+.adaptations-play-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.adaptations-passport,
+.adaptations-result {
+  background: #f2f6e9;
+}
+.adaptations-three-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.adaptations-three-cards article {
+  background: white;
+  border: 1px solid var(--color-line);
+  border-top: 4px solid var(--color-blue);
+  border-radius: 18px;
+  padding: 1.2rem;
+}
+.adaptations-three-cards article:nth-child(2) {
+  border-top-color: var(--color-pink);
+}
+.adaptations-three-cards article span {
+  font-size: 0.82rem;
+  font-weight: bold;
+  color: var(--leaf);
+}
+.adaptations-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.adaptations-page .adaptations-animal-card {
+  padding: 0.65rem;
+  display: grid;
+  align-content: start;
+  text-align: left;
+}
+.adaptations-animal-card span {
+  font-size: 0.82rem;
+  color: var(--color-blue-strong);
+}
+.adaptations-page .adaptations-animal-card[aria-pressed="true"] {
+  border: 2px solid var(--color-blue-strong);
+  background: var(--color-blue-soft);
+}
+.adaptations-animal-art {
+  width: 100%;
+  display: block;
+}
+.adaptations-detail,
+.adaptations-question {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: 1rem;
+}
+.adaptations-detail h3 {
+  font-size: 1.65rem;
+}
+.adaptations-detail dt {
+  font-weight: bold;
+  color: var(--leaf);
+}
+.adaptations-detail dd {
+  margin: 0 0 0.5rem;
+}
+.adaptations-page summary {
+  cursor: pointer;
+  padding: 0.65rem 0;
+  font-weight: bold;
+}
+.adaptations-page progress {
+  width: 100%;
+  accent-color: var(--leaf);
+}
+.adaptations-specimen {
+  align-self: start;
+  background: #f2f6e9;
+  padding: 1rem;
+  border-radius: 16px;
+}
+.adaptations-association {
+  min-width: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  margin: 0 0 1rem;
+  padding: 0.8rem;
+}
+.adaptations-association legend {
+  font-weight: 800;
+}
+.adaptations-drop {
+  border: 1px dashed var(--color-blue-strong);
+  background: var(--color-blue-soft);
+  padding: 0.75rem;
+  margin-bottom: 0.65rem;
+  border-radius: 10px;
+}
+.adaptations-good,
+.adaptations-hint {
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: var(--color-success-soft);
+}
+.adaptations-hint {
+  background: var(--color-pink-soft);
+}
+.adaptations-options {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+}
+.adaptations-page .adaptations-primary {
+  background: var(--color-pink-strong);
+  color: white;
+}
+.adaptations-page .adaptations-primary:hover:enabled {
+  background: #932557;
+}
+.adaptations-primary:disabled {
+  opacity: 0.55;
+}
+@media (max-width: 760px) {
+  .adaptations-expedition,
+  .adaptations-environment-hero,
+  .adaptations-detail,
+  .adaptations-question,
+  .adaptations-three-cards {
+    grid-template-columns: 1fr;
+  }
+  .adaptations-landscape {
+    max-width: 400px;
+    width: 100%;
+    justify-self: center;
+  }
+  .adaptations-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .adaptations-detail .adaptations-animal-art,
+  .adaptations-specimen .adaptations-animal-art {
+    max-width: 240px;
+    margin: auto;
+  }
+  .adaptations-transition {
+    position: static;
+    grid-row: 3;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adaptations-landscape > img {
+    transition: none;
+    transform: none;
+  }
+}

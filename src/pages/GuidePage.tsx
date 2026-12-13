@@ -79,6 +79,11 @@ export function GuidePage() {
         pentru liste). Progresul pentru cele patru misiuni este local;
         reîncercările păstrează realizările anterioare.
       </p>
+      <h2>Mișcarea în natură</h2>
+      <p>Alege mediul aerian, terestru sau acvatic și deschide fișele din atlas.
+        În joc, apasă sau trage o opțiune pentru fiecare dintre cele două întrebări.
+        Cu tastatura, folosește Tab și Enter. După cinci animale treci în runda a doua.
+        Rezultatul îți arată câte asocieri ai făcut din prima încercare și câte ai rezolvat după corectare.</p>
     </section>
   );
 }

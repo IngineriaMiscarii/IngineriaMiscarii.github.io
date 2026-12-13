@@ -5,7 +5,9 @@ import { GuidePage } from "../pages/GuidePage";
 import { SourcesPage } from "../pages/SourcesPage";
 import { ReviewPage } from "../pages/ReviewPage";
 import { NotFoundPage } from "../pages/NotFoundPage";
-import { PlaceholderPage } from "../pages/PlaceholderPage";
+import { AdaptationsPage } from "../features/adaptations/AdaptationsPage";
+import { EnvironmentPage } from "../features/adaptations/EnvironmentPage";
+import { AdaptationGame } from "../features/adaptations/AdaptationGame";
 import { BonesPage } from "../features/bones/BonesPage";
 import { SkeletonGame } from "../features/bones/SkeletonGame";
 import { LabelGame } from "../features/bones/LabelGame";
@@ -39,10 +41,9 @@ export function AppRoutes() {
         <Route path="igiena/coloana" element={<SpinePage />} />
         <Route path="igiena/traumatisme" element={<TraumaPage />} />
         <Route path="igiena/trusa" element={<FirstAidPage />} />
-        <Route
-          path="adaptari/*"
-          element={<PlaceholderPage moduleName="Adaptări" />}
-        />
+        <Route path="adaptari" element={<AdaptationsPage />} />
+        <Route path="adaptari/:mediu" element={<EnvironmentPage />} />
+        <Route path="adaptari/:mediu/joc" element={<AdaptationGame />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>

@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { modules } from '../app/modules';
+import { useAdaptationProgress } from '../features/adaptations/useAdaptationProgress';
 import heroImage from '../assets/brand/hero-home.png';
 
 export function HomePage() {
+  const { completed } = useAdaptationProgress();
   return (
     <div className="home-page">
       <section className="hero home-hero" aria-labelledby="welcome-title">
@@ -33,6 +35,7 @@ export function HomePage() {
               <h3>{module.title}</h3>
               <p className="home-card-subtitle">{module.subtitle}</p>
               <p className="home-card-description">{module.description}</p>
+              {module.id === 'adaptations' && <p>{completed.length}/3 medii completate</p>}
               <div className="home-card-footer"><span className="home-card-duration">◷ {module.duration}</span><Link className="module-link" to={module.route} aria-label={`Intră în modulul ${module.title}`}>Intră în modul <span aria-hidden="true">→</span></Link></div>
             </article>
           ))}

@@ -39,8 +39,15 @@ const wrongMovements: Record<EnvironmentId, LocomotionId[]> = {
 export function optionsFor(animal: Animal, kind: AssociationKind) {
   if (kind === 'movement') return shuffle([
     { id: animal.locomotion, label: locomotions[animal.locomotion] },
-    ...wrongMovements[animal.environment].slice(0, 2).map(id => ({ id, label: locomotions[id] })),
+    ...shuffle(wrongMovements[animal.environment]).slice(0, 2).map(id => ({ id, label: locomotions[id] })),
   ]);
-  const ids = animal.environment === 'terestru' ? ['squid', 'bat'] : animal.environment === 'acvatic' ? ['horse', 'butterfly'] : ['earthworm', 'dolphin'];
+  const distinctStructures: Record<EnvironmentId, string[]> = {
+    terestru: ['ant', 'earthworm', 'horse', 'snail'],
+    acvatic: ['jellyfish', 'seahorse', 'dolphin', 'octopus'],
+    aerian: ['bat', 'butterfly', 'owl', 'bee'],
+  };
+  const candidates = distinctStructures[animal.environment].filter(id =>
+    id !== animal.id && !(animal.id === 'squid' && id === 'octopus'));
+  const ids = shuffle(candidates).slice(0, 2);
   return shuffle([animal, ...ids.map(id => animals.find(a => a.id === id)!)].map(a => ({ id: a.id, label: a.adaptation })));
 }
